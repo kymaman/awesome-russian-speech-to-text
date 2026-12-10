@@ -55,6 +55,17 @@
     "url": "https://withaqua.com/"
   },
   {
+    "name": "DictaFlow",
+    "category": "Desktop Voice Dictation",
+    "platforms": "Windows, macOS, iOS, Android",
+    "languages": "Multilingual (varies by model)",
+    "free_tier": "2,000 cloud words/30 days",
+    "pricing": "$9/mo or $84/yr (USD, direct)",
+    "billing": "USD (direct)",
+    "highlights": "Hold-to-talk cursor insertion, custom vocabulary, Windows Typing Mode",
+    "url": "https://dictaflow.io/"
+  },
+  {
     "name": "FluidVoice",
     "category": "Desktop Voice Dictation",
     "platforms": "macOS",
