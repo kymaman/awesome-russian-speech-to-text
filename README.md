@@ -35,6 +35,7 @@ A curated, up-to-date directory of **Russian speech-to-text (STT / ASR)** tools,
 | **[SaluteSpeech](https://developers.sber.ru/portal/products/smartspeech)** | Cloud ASR & Online | Web, API, TG | RU, EN, KZ | Free developer quota | Pay-as-you-go (RUB) | Strong Russian telephony and media recognition |
 | **[MyMeet.ai](https://mymeet.ai/)** | Meeting Transcription | Web, Meeting Bot, TG | RU, EN, 70+ | Starter minutes | Subscription (RUB/USD) | Auto-joins Zoom, Google Meet, Yandex Telemost |
 | **[Speech2Text](https://speech2text.ru/)** | Online Transcription | Web, TG | RU, EN, 20+ | Trial minutes | Per-minute packages (RUB) | Russian browser editor with speaker labels |
+| **[Rechta (Речта)](https://rechta.ru/)** | Online Transcription | Web | Russian interface | Preview before payment | 200 RUB / 24h, renewal 1,700 RUB / 30d | Audio, video and YouTube transcription |
 | **[TurboScribe](https://turboscribe.ai/)** | Online Transcription | Web | 98+ | 3 files/day up to 30 min | $10-20/mo (USD) | Fast Whisper GPU queue, bulk file uploads |
 | **[GigaAM](https://github.com/salute-developers/GigaAM)** | Open-Source ASR | Python / PyTorch / ONNX | RU | MIT Open Source | Free (self-hosted) | Top open-source Russian WER benchmarks |
 | **[faster-whisper](https://github.com/SYSTRAN/faster-whisper)** | Open-Source Engine | Python / CTranslate2 | 99+ | MIT Open Source | Free (self-hosted) | 4x faster Whisper inference with INT8/FP16 |
@@ -66,6 +67,7 @@ Web platforms for turning interviews, lectures, podcasts, Zoom calls, and video 
 - **[SaluteSpeech (Sber)](https://developers.sber.ru/portal/products/smartspeech)**: High-accuracy Russian speech recognition platform suited for telephony, podcasts, and Russian media archives.
 - **[MyMeet.ai](https://mymeet.ai/)**: AI meeting recorder that automatically joins Zoom, Google Meet, and Yandex Telemost calls and generates action items and structured recaps.
 - **[Speech2Text](https://speech2text.ru/)**: Russian online transcription service with speaker separation, timecodes, browser transcript editor, and per-minute RUB packages.
+- **[Rechta (Речта)](https://rechta.ru/)**: Browser-based transcription of uploaded audio, video and YouTube links. Preview is available before payment; the 24-hour plan is 200 RUB, with renewal at 1,700 RUB per 30 days unless cancelled. TXT and ZIP downloads are included; SRT and VTT are listed for the 30-day plan.
 - **[TurboScribe](https://turboscribe.ai/)**: Fast Whisper-based web transcription offering 3 free files/day (up to 30 min each) and an Unlimited plan paid in USD.
 - **[Sonix](https://sonix.ai/)**: Media-oriented transcription and subtitling platform with an interactive browser editor, multi-language translation, and hourly USD pricing.
 - **[Otter.ai](https://otter.ai/)**: Live meeting transcription and AI summary platform focused on English (plus Spanish and French); does not natively transcribe Russian.
