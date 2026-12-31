@@ -372,5 +372,16 @@
     "billing": "USD / international card",
     "highlights": "Speaker diarization, topic detection, sentiment, and LeMUR LLM tools",
     "url": "https://www.assemblyai.com/"
+  },
+  {
+    "name": "Rechta (Речта)",
+    "category": "Online Audio & Video Transcription",
+    "platforms": "Web",
+    "languages": "Russian interface",
+    "free_tier": "Text preview before payment; full download requires a subscription",
+    "pricing": "200 RUB for 24 hours; renewal 1,700 RUB per 30 days unless cancelled",
+    "billing": "RUB, T-Bank",
+    "highlights": "Transcribes uploaded audio and video or YouTube links; TXT and ZIP downloads, SRT and VTT on the 30-day plan",
+    "url": "https://rechta.ru/"
   }
 ]
